@@ -16,4 +16,5 @@ Algemene regels:
 2. Elkaar Feedback geven via github
 3. Commit messages (Duidelijk en specifiek)
 4. Niet merchen op de MAIN wanneer het niet af is
+5. Vaker je brances toevoegen (als het onderdeel werkt aan de main(zonder errors)!)
 5. Melden wanneer je niet aanwezig ben
