@@ -1,0 +1,19 @@
+Template engine: Handlebars
+Wij hebben dit gekozen om dat 3 mensen van de 5 dit al gebruikte.
+
+Coding Standaards:
+1. Geen semicolons (;)
+2. Tabs
+3. Double quotes
+4. PrintWitdt: 160
+5. ES6
+7. Node
+8. Eslint
+9. Scss
+
+Algemene regels:
+1. Niet pushen op de main
+2. Elkaar Feedback geven via github
+3. Commit messages (Duidelijk en specifiek)
+4. Niet merchen op de MAIN wanneer het niet af is
+5. Melden wanneer je niet aanwezig ben
