@@ -11,3 +11,6 @@ Minimize plaatjes (comprimeren), bestanden, uglify, lazy loading, etc
 
 ## Tool om website performance te testen
 PageSpeed Insights
+
+## Tool om images te comprimeren
+Tinyjpg
