@@ -32,19 +32,20 @@ De admin:
 ## Quinesha
 must have
 - Registreren/inloggen (front-end + backend)
+> (gebruikers + admin)
 - Voorkeuren aangeven form (backend)
 
 should have
 - Voorkeuren aanpassen form (backend) - Quinesha
 
 ## Mila
-must have
+Must have
 - Voorkeuren aangeven form (frontend)
 - Informatie pagina (Frontend)
 - Match structuur (backend) 
 
 ## Jop 
-must have
+Must have
 - Overview pagina producten filteren client-side (frontend)
 - Dieren toevoegen en deleten admin form (frontend + backend)
 
@@ -52,17 +53,18 @@ Should have
 - Bestel pagina form (backend)
 
 ## Arron
-must have
+Must have
 - producten liken (backend + frontend)
 
 ## Thije
-must have
+Must have
 - Bestel pagina form (frontend)
 - Admin pagina's (frontend)
 
 # non code taakverdeling
-- Design
-- Build tool
+- Design uitwerken - 
+- Build tool uitwerken - 
+- Performance uitwerken - 
 
 
 
