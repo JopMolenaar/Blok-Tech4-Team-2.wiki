@@ -46,10 +46,12 @@ should have
 - Overview pagina producten filteren client-side (frontend)
 - Dieren toevoegen en deleten admin form (frontend + backend)
 
-- producten liken (backend + frontend)- Arron
+## Arron
+- producten liken (backend + frontend)
 
-- Bestel pagina form (frontend) - Thije
-- Bestel pagina form (backend) - Thije + Jop
+
+- Bestel pagina form (frontend)
+- Bestel pagina form (backend)
 
 
 - Design
