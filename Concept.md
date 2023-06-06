@@ -61,7 +61,7 @@ Must have
 - Bestel pagina form (frontend)
 - Admin pagina's (frontend)
 
-# non code taakverdeling
+# Non code taakverdeling
 - Design uitwerken - Quinesha
 - Bundler voor css - Mila
 - Bundler voor js - Thije
