@@ -23,4 +23,4 @@ Om de versie van de main te krijgen (wat je moet doen voordat je begint met code
 ```
 git fetch
 
-git pull origin main `
+git pull origin main
