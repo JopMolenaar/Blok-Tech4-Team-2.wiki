@@ -48,15 +48,15 @@ should have
 
 ## Arron
 - producten liken (backend + frontend)
+- Admin pagina's
 
-
+# Thije
 - Bestel pagina form (frontend)
-- Bestel pagina form (backend)
+- Bestel pagina form (backend) + (Jop)
 
-
+# non code taakverdeling
 - Design
 - Build tool
-- 
 
 
 
