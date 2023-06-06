@@ -29,13 +29,13 @@ De admin:
 
 Interesses/ producten:
 
-Activiteit= Actieve dieren - Rustige dieren
+activiteit = Actieve dieren - Rustige dieren
 
-leefstijl= Binnen dieren - Buiten dieren - beiden
+leefstijl = Binnen dieren - Buiten dieren - beiden
 
-Grote= Grote dieren - Kleine dieren - Middel
+grootte = Grote dieren - Kleine dieren - Middel
 
-Dag= Nacht dieren - Dag dieren
+dag = Nacht dieren - Dag dieren
 
 # Taakverdeling
 
