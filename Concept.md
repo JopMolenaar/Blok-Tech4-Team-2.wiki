@@ -52,6 +52,7 @@ should have
 
 ## Thije
 - Bestel pagina form (frontend)
+- Admin pagina's (frontend)
 
 # non code taakverdeling
 - Design
