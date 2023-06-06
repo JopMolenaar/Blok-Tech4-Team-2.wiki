@@ -7,3 +7,7 @@ Minimize plaatjes (comprimeren), bestanden, uglify, lazy loading, etc
 - Remove "render-blocking" resources
 - Use cashing appropriately 
 - Compress assets (gzip)
+
+
+## Tool om website performance te testen
+PageSpeed Insights
