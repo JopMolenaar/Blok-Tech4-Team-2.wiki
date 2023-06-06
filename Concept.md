@@ -62,9 +62,11 @@ Must have
 - Admin pagina's (frontend)
 
 # non code taakverdeling
-- Design uitwerken - 
-- Build tool uitwerken - 
-- Performance uitwerken - 
+- Design uitwerken - Quinesha
+- Bundler voor css - Mila
+- Bundler voor js - Thije
+- Taskrunner - Jop
+- Performance uitwerken - Arron
 
 
 
