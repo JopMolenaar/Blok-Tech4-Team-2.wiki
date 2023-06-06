@@ -27,15 +27,10 @@ De admin:
 * Dieren toevoegen
 
 Interesses/ producten:
-* Actieve dieren
-* Binnen dieren
-* Grote dieren
-* Kleine dieren
-* nacht dieren
-* Dag dieren
-* Boerderij dieren
-* Hypo allergeen
-* Luide dieren
+Activiteit= * Actieve dieren - Rustige dieren
+leefstijl= * Binnen dieren - Buiten dieren - beiden
+Grote= * Grote dieren - Kleine dieren - Middel
+Dag= * nacht dieren - Dag dieren
 
 # Taakverdeling
 
