@@ -1,7 +1,7 @@
-Bundle CSS: (POST/ RPE PROCESSOR)
+# Bundle CSS: (POST/ RPE PROCESSOR)
 
 
-Bundle JS:
+# Bundle JS:
 
 ### Rollup
 
@@ -12,4 +12,4 @@ Some key features of Rollup are:
 - Offers more elasticity.
 
 
-Task runner (gulp, grunt of iets anders):
+# Task runner (gulp, grunt of iets anders):
