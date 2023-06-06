@@ -26,6 +26,16 @@ De admin:
 * Overview pagina
 * Dieren toevoegen
 
+Interesses/ producten:
+* Actieve dieren
+* Binnen dieren
+* Grote dieren
+* Kleine dieren
+* nacht dieren
+* Dag dieren
+* Boerderij dieren
+* Hypo allergeen
+* Luide dieren
 
 # Taakverdeling
 
