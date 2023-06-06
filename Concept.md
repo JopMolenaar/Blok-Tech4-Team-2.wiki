@@ -29,17 +29,32 @@ De admin:
 
 # Taakverdeling
 
-- Registreren/inloggen (front-end + backend) - Quinesha
-- Informatie pagina (Frontend + backend) - Mila
-- Voorkeuren aangeven form (frontend + backend) - Mila
-- Match structuur (backend) - Mila + Jop
-- Overview pagina producten filteren client-side (frontend) - Jop
-- Dieren toevoegen form (frontend + backend)- Jop
-- producten liken - Arron
+## Quinesha
+must have
+- Registreren/inloggen (front-end + backend)
+- Voorkeuren aangeven form (backend)
+
+should have
+- Voorkeuren aanpassen form (backend) - Quinesha
+
+## Mila
+- Voorkeuren aangeven form (frontend)
+- Informatie pagina (Frontend)
+- Match structuur (backend) 
+
+## Jop 
+- Overview pagina producten filteren client-side (frontend)
+- Dieren toevoegen en deleten admin form (frontend + backend)
+
+- producten liken (backend + frontend)- Arron
+
 - Bestel pagina form (frontend) - Thije
 - Bestel pagina form (backend) - Thije + Jop
 
 
+- Design
+- Build tool
+- 
 
 
 
