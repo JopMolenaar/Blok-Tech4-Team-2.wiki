@@ -45,14 +45,13 @@ should have
 ## Jop 
 - Overview pagina producten filteren client-side (frontend)
 - Dieren toevoegen en deleten admin form (frontend + backend)
+- Bestel pagina form (backend)
 
 ## Arron
 - producten liken (backend + frontend)
-- Admin pagina's
 
-# Thije
+## Thije
 - Bestel pagina form (frontend)
-- Bestel pagina form (backend) + (Jop)
 
 # non code taakverdeling
 - Design
