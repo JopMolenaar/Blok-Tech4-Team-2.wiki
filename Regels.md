@@ -19,4 +19,4 @@ Algemene regels:
 5. Vaker je brances toevoegen (als het onderdeel werkt aan de main(zonder errors)!)
 5. Melden wanneer je niet aanwezig ben
 
-Om de versie van de main te krijgen (wat je moet doen voordat je begint met coderen in vs code) typ je in de terminal ```git pull origin main```
+Om de versie van de main te krijgen (wat je moet doen voordat je begint met coderen in vs code) typ je in de terminal ```git pull origin main```.
