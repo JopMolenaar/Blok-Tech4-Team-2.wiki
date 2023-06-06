@@ -1,3 +1,5 @@
+# Features A1
+
 - Quinesha: inlog/registreren en deleten
 - Jop: Form
 - Mila: Matching
@@ -21,3 +23,7 @@ De admin:
 * inloggen
 * Overview pagina
 * Dieren toevoegen
+
+
+
+# Taak verdeling
