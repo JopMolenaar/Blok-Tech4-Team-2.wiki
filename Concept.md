@@ -38,19 +38,25 @@ should have
 - Voorkeuren aanpassen form (backend) - Quinesha
 
 ## Mila
+must have
 - Voorkeuren aangeven form (frontend)
 - Informatie pagina (Frontend)
 - Match structuur (backend) 
 
 ## Jop 
+must have
 - Overview pagina producten filteren client-side (frontend)
 - Dieren toevoegen en deleten admin form (frontend + backend)
+
+Should have
 - Bestel pagina form (backend)
 
 ## Arron
+must have
 - producten liken (backend + frontend)
 
 ## Thije
+must have
 - Bestel pagina form (frontend)
 - Admin pagina's (frontend)
 
