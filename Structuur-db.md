@@ -3,6 +3,10 @@
 user {
   naam: ~,
   achternaam: ~
+  interesses {
+    grootte: ~,
+    activiteit: ~
+  }
 }
 ```
 
@@ -10,6 +14,8 @@ user {
 ```
 product {
   soort: ~,
-  naam: ~
+  naam: ~, 
+  grootte: ~,
+  activiteit: ~
 }
 ```
