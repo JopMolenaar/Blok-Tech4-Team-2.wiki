@@ -26,11 +26,16 @@ De admin:
 * Overview pagina
 * Dieren toevoegen
 
+
 Interesses/ producten:
-Activiteit= * Actieve dieren - Rustige dieren
-leefstijl= * Binnen dieren - Buiten dieren - beiden
-Grote= * Grote dieren - Kleine dieren - Middel
-Dag= * nacht dieren - Dag dieren
+
+Activiteit= Actieve dieren - Rustige dieren
+
+leefstijl= Binnen dieren - Buiten dieren - beiden
+
+Grote= Grote dieren - Kleine dieren - Middel
+
+Dag= Nacht dieren - Dag dieren
 
 # Taakverdeling
 
