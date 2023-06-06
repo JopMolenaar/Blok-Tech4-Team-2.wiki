@@ -27,5 +27,22 @@ De admin:
 * Dieren toevoegen
 
 
+# Taakverdeling
 
-# Taak verdeling
+- Registreren/inloggen (front-end + backend) - Quinesha
+
+- Informatie pagina (Frontend + backend) - Mila
+- Match structuur (backend) - Mila 
+
+- Voorkeuren aangeven form (frontend + backend) - Arron
+
+- Overview pagina producten filteren client-side (frontend) - Jop
+- Dieren toevoegen form (frontend + backend)- Jop
+
+- Bestel pagina form (frontend) - Thije
+- Bestel pagina form (backend) - Thije + Jop
+
+
+
+
+
