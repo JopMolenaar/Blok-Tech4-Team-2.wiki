@@ -37,6 +37,7 @@ NOTE: IK WEET NIET OF HET UIT ELKAAR HOUDEN VAN DE GEBRUIKERS EEN IMPACT GAAT HE
 > filteren op de client side zit op deze pagina en maakt geen extra routes aan 
 - Account instellingen: `/account`
 > Hier kan je je gegevens en interesses aanpassen. 
+- Producten die geliked zijn: `/producten/favorieten`
 - Product detail pagina: `/producten/:product`
 - Product bestel pagina: `/producten/:product/bestellen`
 
