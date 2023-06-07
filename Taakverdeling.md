@@ -18,7 +18,7 @@ Must have
 ## Jop 
 Must have
 - Overview pagina producten + filteren client-side (frontend)
-- Dieren toevoegen en deleten admin form (frontend + backend)
+- Dieren toevoegen en aanpassen admin form (frontend + backend)
 
 Should have
 - Bestel pagina form (backend)
@@ -26,12 +26,12 @@ Should have
 ## Arron
 Must have
 - producten liken (backend + frontend)
-- Admin overview producten pagina (backend)
+- Admin overview producten pagina + producten op de pagina kunnen deleten (backend)
 
 ## Thije
 Must have
 - Bestel pagina form (frontend)
-- Admin pagina's (frontend)
+- Admin overview producten pagina (frontend)
 
 # Non code taakverdeling
 - Design uitwerken - Quinesha
