@@ -43,7 +43,8 @@ NOTE: IK WEET NIET OF HET UIT ELKAAR HOUDEN VAN DE GEBRUIKERS EEN IMPACT GAAT HE
 
 ## Admin
 - Overzicht pagina producten: `/producten-overzicht` 
-> De knop om een product te verwijderen zit al op deze pagina en wordt opgewacht door `app.post("/producten-overzicht/verwijderen"`
-> Could have: een zoekfunctie
+> De knop om een product te verwijderen zit al op deze pagina en wordt opgewacht door `app.post("/producten-overzicht/verwijderen"
 - Producten aanpassen: `/producten-overzicht/aanpassen`
 - Producten toevoegen: `/producten-overzicht/toevoegen`
+
+**Could have** voor admin: een zoekfunctie op `/producten-overzicht` 
