@@ -34,7 +34,7 @@ NOTE: IK WEET NIET OF HET UIT ELKAAR HOUDEN VAN DE GEBRUIKERS EEN IMPACT GAAT HE
 - Registratie gegevens form: `/registreren`
 - Interesses aangeven form: `/registreren/interesses` 
 - Product pagina: `/producten`
-> filteren op de client side zit op deze pagina en maakt geen extra routes aan 
+> filteren op de client-side zit op deze pagina en maakt geen extra routes aan 
 - Account instellingen: `/account`
 > Hier kan je je gegevens en interesses aanpassen. 
 - Producten die geliked zijn: `/producten/favorieten`
