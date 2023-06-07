@@ -17,7 +17,7 @@ Must have
 
 ## Jop 
 Must have
-- Overview pagina producten filteren client-side (frontend)
+- Overview pagina producten + filteren client-side (frontend)
 - Dieren toevoegen en deleten admin form (frontend + backend)
 
 Should have
@@ -26,6 +26,7 @@ Should have
 ## Arron
 Must have
 - producten liken (backend + frontend)
+- Admin overview producten pagina (backend)
 
 ## Thije
 Must have
