@@ -30,7 +30,7 @@ Must have
 
 ## Thije
 Must have
-- Bestel pagina form (frontend)
+- Confirmation form (frontend)
 - Admin overview producten pagina (frontend)
 
 # Non code taakverdeling
