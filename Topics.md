@@ -5,7 +5,7 @@
 MongoDB is document based by nature. Instead of being relational like MySQL. You can try to do some data moddeling by restructuring your database for allowing basic relationships or references. Like embedded relationships or referenced relationships.
 
 ## Jop
-#13 - Implement Continous Integration (deployment)
+#14 - Implement Unit Testing
 
 
 
