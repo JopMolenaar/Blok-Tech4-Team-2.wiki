@@ -17,5 +17,9 @@ Een aantal bronnen die ik heb bekeken zijn:
 
 Hierdoor begreep ik meer wat testen inhield en gaf mij een start om mocha te integreren in ons project. 
 
+## Quinesha
 
+### 3 - Implement user authentication with passport.js
+--
+Passport is authentication middleware for Node. It offers more detailed support for authentication using a username and password but also external login methods like Facebook, Twitter.
 
