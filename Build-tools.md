@@ -13,6 +13,7 @@ Samenvoegen, Compileren, Minifyen en optimaliseren
 
 ### Bronnen
 
+* CSS. (z.d.). https://parceljs.org/languages/css/#:~:text=Parcel%20includes%20equivalents%20of%20autoprefixer,not%20need%20PostCSS%20at%20all.
 * Kanevsky, A. (2016). Gulp: A Web Developer’s Secret Weapon for Maximizing Site Speed. Toptal Engineering Blog. https://www.toptal.com/javascript/optimize-js-and-css-with-gulp
 
 # Bundle JS:
