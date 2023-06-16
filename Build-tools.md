@@ -6,7 +6,8 @@ Met Parcel kun je verschillende CSS-bestanden importeren en ze bundelen tot éé
 ### Installatie
 Om Parcel te gebruiken voor CSS-bundeling, moet je Parcel installeren via npm (Node Package Manager) en een Parcel-configuratiebestand (zoals package.json) instellen voor je project. In de configuratie kun je aangeven welke CSS-bestanden je wilt bundelen en hoe je de bundeling wilt aanpassen. Vervolgens kun je Parcel gebruiken om het bouwproces te starten, waarna het de CSS-bestanden bundelt en het resulterende geoptimaliseerde bestand genereert.
 
-### Gulp kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoegen, compileren en optimaliseren als onderdeel van je buildproces. Je kan css gebruiken voor:
+## Gulp 
+kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoegen, compileren en optimaliseren als onderdeel van je buildproces. Je kan css gebruiken voor:
 
 Samenvoegen, Compileren, Minifyen en optimaliseren
 
