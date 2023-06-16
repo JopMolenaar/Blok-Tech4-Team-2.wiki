@@ -12,18 +12,18 @@ kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoeg
 Samenvoegen, Compileren, Minifyen en optimaliseren
 ### webpack
 webpack kan worden gebruikt als een CSS-bundle, maar wordt voornamelijk met js gebruikt. Webpack kan gebruikt worden voor:
+Laden van CSS-bestanden (loaders), Optimalisatie en minificatie Modulebundeling
 
 ***
 
-### Modulebundeling
-Laden van CSS-bestanden (loaders), Optimalisatie en minificatie
-Complexiteit: Als je op zoek bent naar een eenvoudige en gemakkelijk te gebruiken tool zonder veel configuratie, dan kan Parcel een goede keuze zijn. Parcel is een zero-configuration bundler die automatisch de meeste taken voor je afhandelt.
+### Complexiteit
+Parcel is eenvoudig en gemakkelijk te gebruiken zonder veel configuratie. Parcel is een zero-configuration bundler die automatisch de meeste taken voor je afhandelt.
 
 ### Flexibiliteit
-Gulp biedt een grote flexibiliteit en aanpasbaarheid vanwege het brede scala aan plug-ins en configuratiemogelijkheden. Als je op zoek bent naar een bundler waarmee je je bundelproces zeer gedetailleerd kunt aanpassen, kan Gulp een goede optie zijn.
+Gulp biedt een grote flexibiliteit en aanpasbaarheid vanwege het brede scala aan plug-ins en configuratie mogelijkheden. Gulp is goed om gedetailleerd te kunt aanpassen.
 
 ### Geavanceerde mogelijkheden
-Als je geavanceerde functies nodig hebt, zoals code splitting, lazy loading of hot module replacement, dan is webpack wellicht de beste keuze. Webpack is krachtig en biedt een uitgebreide set aan mogelijkheden voor het optimaliseren en bundelen van CSS en JavaScript.
+Voor code splitting, lazy loading of hot module replacement, dan is webpack wellicht de beste keuze. Webpack is krachtig en biedt een uitgebreide set aan mogelijkheden voor het optimaliseren en bundelen van CSS en JavaScript.
 
 ***
 
