@@ -1,10 +1,14 @@
 # Bundle CSS: (POST/ RPE PROCESSOR)
 
 ### Parcel
-Parcel lets you import several CSS files and bundle them into a single file that can be efficiently loaded by a Web browser. It also provides options for optimizing CSS code, such as removing unused styles and reducing file size.
+Met Parcel kun je verschillende CSS-bestanden importeren en ze bundelen tot één bestand dat efficiënt kan worden geladen door een webbrowser. Het biedt ook opties voor het optimaliseren van CSS-code, zoals het verwijderen van ongebruikte stijlen en het verkleinen van de bestandsgrootte.
 
-### Installation
-To use Parcel for CSS bundling, you need to install Parcel via npm (Node Package Manager) and set up a Parcel configuration file (such as package.json) for your project. In the configuration, you can specify which CSS files you want to bundle and how you want to customize the bundling. Then you can use Parcel to start the build process, after which it bundles the CSS files and generates the resulting optimized file.
+### Installatie
+Om Parcel te gebruiken voor CSS-bundeling, moet je Parcel installeren via npm (Node Package Manager) en een Parcel-configuratiebestand (zoals package.json) instellen voor je project. In de configuratie kun je aangeven welke CSS-bestanden je wilt bundelen en hoe je de bundeling wilt aanpassen. Vervolgens kun je Parcel gebruiken om het bouwproces te starten, waarna het de CSS-bestanden bundelt en het resulterende geoptimaliseerde bestand genereert.
+
+### Gulp kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoegen, compileren en optimaliseren als onderdeel van je buildproces. Je kan css gebruiken voor:
+
+Samenvoegen, Compileren, Minifyen en optimaliseren
 
 
 # Bundle JS:
