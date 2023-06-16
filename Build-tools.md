@@ -45,10 +45,12 @@ Some key features of Rollup are:
 
 
 # Task runner (gulp, grunt of iets anders):
-Wat is een task runner? Een task runner kan bepaalde taken zoals het brengen van scss naar css, het minimizen en het lelijk maken van files en nog meer, automatiseren. Er zijn een aantal soorten namelijk Gulp, Grunt, en Bower. Gulp en Grunt zijn vooral voor het automatiseren van de workflow en daarin heb ik gelezen dat Gulp sneller is dan Grunt. Ook ben ik met gulp al een keer in aanraking gekomen op stage. 
-Daarom heb ik gekozen om Gulp in ons project te verwerken. Dit is uiteindelijk gelukt na wat trial and error en het proberen te begrijpen. Ik begrijp het nu en het ziet er al iets overzichtelijker uit. Ik ben gestart met alleen het converten van scss naar css maar met gulp kan je nog veel meer automatiseren zoals minify en uglify maken van de css files, maar ook script files en nog meer. 
+## Wat is een task runner? 
+Een task runner kan bepaalde taken zoals het brengen van scss naar css, het minifyen en het lelijk maken van files en nog meer, automatiseren. Er zijn een aantal verschillende taskrunners namelijk onderandere Gulp, Grunt, en Bower. Bower is handig voor het managen van de client-side libraries en Gulp en Grunt zijn vooral voor het automatiseren van de workflow. Gulp is wel sneller dan Grunt en ik ben al een keer in aanraking gekomen met Gulp op stage, hierdoor kies ik ervoor om Gulp in ons project te verwerken. 
 
-## Bronnen: 
+Dit is uiteindelijk gelukt na wat trial and error en het proberen te begrijpen. Ik begrijp het nu en het ziet er al iets overzichtelijker uit. Ik ben gestart met alleen het converten van scss naar css maar met gulp kan je nog veel meer automatiseren zoals minifyen en uglifyen van de css files, maar ook script files en nog meer. 
+
+### Bronnen: 
 - https://stackoverflow.com/questions/34287542/what-are-the-differences-between-grunt-gulp-js-and-bower-why-when-to-use-the
 - https://cmatskas.com/setting-up-a-gulp-task-with-visual-studio-code/#:~:text=Open%20the%20Node.,This%20command%20installs%20Gulp%20globally.
 - https://www.keycdn.com/blog/gulp-vs-grunt#:~:text=Gulp%20vs%20Grunt%3A%20Speed&text=The%20reason%20for%20Gulp's%20current,one%20task%20at%20a%20time.
