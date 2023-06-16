@@ -46,7 +46,7 @@ Some key features of Rollup are:
 
 # Task runner (gulp, grunt of iets anders):
 Wat is een task runner? Een task runner kan bepaalde taken zoals het brengen van scss naar css, het minimizen en het lelijk maken van files en nog meer, automatiseren. Er zijn een aantal soorten namelijk Gulp, Grunt, en Bower. Gulp en Grunt zijn vooral voor het automatiseren van de workflow en daarin heb ik gelezen dat Gulp sneller is dan Grunt. Ook ben ik met gulp al een keer in aanraking gekomen op stage. 
-Daarom heb ik gekozen om Gulp in ons project te verwerken. 
+Daarom heb ik gekozen om Gulp in ons project te verwerken. Dit is uiteindelijk gelukt na wat trial and error en het proberen te begrijpen. Ik begrijp het nu en het ziet er al iets overzichtelijker uit. 
 Bronnen: 
 - https://stackoverflow.com/questions/34287542/what-are-the-differences-between-grunt-gulp-js-and-bower-why-when-to-use-the
 - https://cmatskas.com/setting-up-a-gulp-task-with-visual-studio-code/#:~:text=Open%20the%20Node.,This%20command%20installs%20Gulp%20globally.
