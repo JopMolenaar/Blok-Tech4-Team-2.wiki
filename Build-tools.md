@@ -11,6 +11,9 @@ kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoeg
 
 Samenvoegen, Compileren, Minifyen en optimaliseren
 
+### Bronnen
+
+* Kanevsky, A. (2016). Gulp: A Web Developer’s Secret Weapon for Maximizing Site Speed. Toptal Engineering Blog. https://www.toptal.com/javascript/optimize-js-and-css-with-gulp
 
 # Bundle JS:
 
