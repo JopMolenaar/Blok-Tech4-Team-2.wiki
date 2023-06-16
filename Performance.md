@@ -1,7 +1,8 @@
 # Performance
 
-Minimize plaatjes (comprimeren), bestanden, uglify, lazy loading, etc
-
+- Minimize plaatjes (comprimeren), bestanden. 
+- Uglify
+- lazy loading
 - Minimize assets (img/css/js/html)
 - Minify requests (img/css/js/html)
 - Remove "render-blocking" resources
