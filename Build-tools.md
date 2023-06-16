@@ -10,11 +10,15 @@ Om Parcel te gebruiken voor CSS-bundeling, moet je Parcel installeren via npm (N
 kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoegen, compileren en optimaliseren als onderdeel van je buildproces. Je kan css gebruiken voor:
 
 Samenvoegen, Compileren, Minifyen en optimaliseren
+### webpack
+webpack kan worden gebruikt als een CSS-bundle, maar wordt voornamelijk met js gebruikt. Webpack kan gebruikt worden voor:
 
+Modulebundeling, Laden van CSS-bestanden (loaders), Optimalisatie en minificatie
 ### Bronnen
 
 * CSS. (z.d.). https://parceljs.org/languages/css/#:~:text=Parcel%20includes%20equivalents%20of%20autoprefixer,not%20need%20PostCSS%20at%20all.
 * Kanevsky, A. (2016). Gulp: A Web Developer’s Secret Weapon for Maximizing Site Speed. Toptal Engineering Blog. https://www.toptal.com/javascript/optimize-js-and-css-with-gulp
+* Bundling CSS with webpack Loaders. (z.d.). https://www.learnhowtoprogram.com/intermediate-javascript/test-driven-development-and-environments-with-javascript/bundling-css-with-webpack-loaders#:~:text=The%20loaders%20will%20actually%20transform,so%20webpack%20can%20bundle%20it.
 
 # Bundle JS:
 
