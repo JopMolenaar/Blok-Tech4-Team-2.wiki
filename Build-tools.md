@@ -3,13 +3,10 @@
 ### Parcel
 Met Parcel kun je verschillende CSS-bestanden importeren en ze bundelen tot één bestand dat efficiënt kan worden geladen door een webbrowser. Het biedt ook opties voor het optimaliseren van CSS-code, zoals het verwijderen van ongebruikte stijlen en het verkleinen van de bestandsgrootte.
 
-Installatie:
-Om Parcel te gebruiken voor CSS-bundeling, moet je Parcel installeren via npm (Node Package Manager) en een Parcel-configuratiebestand (zoals package.json) instellen voor je project. In de configuratie kun je aangeven welke CSS-bestanden je wilt bundelen en hoe je de bundeling wilt aanpassen. Vervolgens kun je Parcel gebruiken om het bouwproces te starten, waarna het de CSS-bestanden bundelt en het resulterende geoptimaliseerde bestand genereert.
-
 ### Gulp 
 kan worden gebruikt als een CSS-bundler. Met Gulp kun je CSS-bestanden samenvoegen, compileren en optimaliseren als onderdeel van je buildproces. Je kan css gebruiken voor:
-
 Samenvoegen, Compileren, Minifyen en optimaliseren
+
 ### webpack
 webpack kan worden gebruikt als een CSS-bundle, maar wordt voornamelijk met js gebruikt. Webpack kan gebruikt worden voor:
 Laden van CSS-bestanden (loaders), Optimalisatie en minificatie Modulebundeling
@@ -24,6 +21,15 @@ Gulp biedt een grote flexibiliteit en aanpasbaarheid vanwege het brede scala aan
 
 ### Geavanceerde mogelijkheden
 Voor code splitting, lazy loading of hot module replacement, dan is webpack wellicht de beste keuze. Webpack is krachtig en biedt een uitgebreide set aan mogelijkheden voor het optimaliseren en bundelen van CSS en JavaScript.
+
+***
+### Gekozen
+
+Uiteidelijk heb ik ervoor gekozen om gulp te gebruiken, een van de andere teamleden was hier al mee begonnen ik heb ervoor gekozen om mijn deel hier aan toevoegen inplaats van verschillende bundlers. Er is ontzettend veel wat je met gulp kan gaan doen. Ik heb gekozen om 3 onderdelen te verwerken=
+
+1. gulp-autoprefixer: Deze plug-in voegt automatisch vendor-prefixes toe aan je CSS-regels om ervoor te zorgen dat ze correct werken in verschillende webbrowsers.
+2. gulp-clean-css: Deze plug-in minimaliseert en comprimeert je CSS-bestanden om de bestandsgrootte te verkleinen en de laadtijd van je webpagina te verbeteren.
+3. gulp-livereload: Deze plug-in maakt gebruik van de LiveReload-browserextensie om automatisch je webpagina te herladen wanneer er wijzigingen worden gedetecteerd in je CSS-bestanden.
 
 ***
 
