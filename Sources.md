@@ -1,0 +1,2 @@
+images:
+Background image login & signup page [Image by macrovector on Freepik](https://www.freepik.com/free-vector/cats-paws-set-flat-style_13153666.htm#page=2&query=pet%20pattern&position=4&from_view=search&track=ais)
