@@ -1,9 +1,9 @@
 
 ## Mila
 
-### 11 - Try to implement some sort of 'relational database' in MongDB
+### 7 - Work on proper error handling
 --
-MongoDB is document based by nature. Instead of being relational like MySQL. You can try to do some data moddeling by restructuring your database for allowing basic relationships or references. Like embedded relationships or referenced relationships.
+Learn about how to handle errors in a Node Project and implement those. There is lots of resources online on error handling in node (error object, try / catch, throw, promises). Look where error-handling is especially usefull in your application (submitting forms for example).
 
 ## Jop
 
