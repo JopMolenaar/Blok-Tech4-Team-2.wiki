@@ -8,9 +8,11 @@
 # Hoe minimize je plaatjes/bestanden?
 Het minimizen van plaatjes en bestanden kan op verschillende manieren. Een aantal van deze manieren zijn als volgt: 
 
-## Image Compression: Door het comprimeren van afbeeldingen kan de de grootte van deze files significant verkleinen zonder de kwaliteit van de afbeeldingen te verlagen. Om dit te kunnen doen kan je gebruik maken van verschillende soorten tools of libraries zoals TinyPNG, TinyJPG, ImageOptim of Kraken.io. 
+## Image Compression
+Door het comprimeren van afbeeldingen kan de de grootte van deze files significant verkleinen zonder de kwaliteit van de afbeeldingen te verlagen. Om dit te kunnen doen kan je gebruik maken van verschillende soorten tools of libraries zoals TinyPNG, TinyJPG, ImageOptim of Kraken.io. 
 
-## Image formats: Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
+## Image formats
+Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
 
 ## Wat is uglify?
 Uglify werkt doormiddel van UglifyJS, dit is een veelgebruikte tool voor het minimaliseren van JavaScript-bestanden. Het doel van deze tool is om de omvang van JavaScript-bestanden te verkleinen door onnodige tekens, spaties en variabelen te verwijderen, evenals door variabelen van een andere naam te voorzien. Het resultaat is een gecomprimeerde versie van de code.
