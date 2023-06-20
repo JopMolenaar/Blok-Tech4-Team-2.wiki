@@ -14,7 +14,7 @@ Door het comprimeren van afbeeldingen kan de de grootte van deze files significa
 ## Image formats
 Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
 
-## Wat is uglify?
+## Uglify?
 Uglify werkt doormiddel van UglifyJS, dit is een veelgebruikte tool voor het minimaliseren van JavaScript-bestanden. Het doel van deze tool is om de omvang van JavaScript-bestanden te verkleinen door onnodige tekens, spaties en variabelen te verwijderen, evenals door variabelen van een andere naam te voorzien. Het resultaat is een gecomprimeerde versie van de code.
 
 Het proces van UglifyJS kan worden onderverdeeld in verschillende stappen. Allereerst wordt de JavaScript-code geanalyseerd met behulp van een lexer, die de code opsplitst in afzonderlijke tokens, zoals sleutelwoorden, operators, variabelen en strings.
@@ -29,7 +29,7 @@ Nadat deze transformaties zijn toegepast, genereert UglifyJS de geminificeerde J
 
 Het gebruik van UglifyJS resulteert in kleinere JavaScript-bestanden, waardoor websites sneller kunnen worden gedownload en betere prestaties kunnen leveren. Het is echter van belang om voorzichtig te zijn bij het toepassen van agressieve optimalisaties, aangezien dit de functionaliteit van de resulterende code kan beïnvloeden. Het wordt aanbevolen om de geminificeerde code grondig te testen om te controleren of deze correct functioneert zoals verwacht.
 
-## Wat is lazy loading?
+## Lazy loading?
 Lazy loading is een techniek die wordt gebruikt om het laden of initialiseren van een bron uit te stellen totdat deze daadwerkelijk nodig is. In plaats van alle bronnen direct te laden, wordt het laden ervan uitgesteld totdat de bron specifiek wordt opgevraagd.
 
 Lazy loading wordt vaak gebruikt om de laadtijd van webpagina's of -applicaties te optimaliseren door de initiële paginalaadtijd te verminderen en de algehele prestaties te verbeteren. Het is vooral nuttig bij het werken met grote of een grote hoeveelheid bronnen zoals afbeeldingen, video's of andere mediabestanden.
