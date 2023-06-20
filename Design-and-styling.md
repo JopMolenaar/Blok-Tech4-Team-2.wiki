@@ -1,4 +1,4 @@
-## Styleguide
+## Styleguide: Quinesha
 ![Web 1920 – 1](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/b249fa6c-e3e1-45fc-9c07-30547206276c)
 
 ## Images
