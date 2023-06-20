@@ -9,6 +9,12 @@ must have
 should have
 - Voorkeuren aanpassen form (backend) - Quinesha
 
+Wiki
+- Design
+- Minimize assets
+- Lazy loading
+- Uglify
+
 ## Mila
 Must have
 - Voorkeuren aangeven form (frontend)
