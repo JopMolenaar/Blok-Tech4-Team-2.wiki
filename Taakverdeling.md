@@ -9,7 +9,7 @@ must have
 should have
 - Voorkeuren aanpassen form (backend) - Quinesha
 
-Wiki
+Front-end
 - Design
 - Minimize assets
 - Lazy loading
