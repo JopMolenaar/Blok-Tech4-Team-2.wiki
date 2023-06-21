@@ -56,6 +56,7 @@ Binnen onze applicatie heb ik passport.js gebruikt om de gebruiker de mogelijkhe
 ### Recources:
 - https://www.passportjs.org/
 - [Tutorial by Coding Shiksha](https://youtu.be/uA1VO_E8tXM)
+- [Totorial by Web Dev Simplified](https://www.youtube.com/watch?v=-RCnNyD0L-s&t=599s)
 - [Google API](https://developers.google.com/identity/protocols/oauth2)
 - [ChatGPT](https://chat.openai.com/)
 
