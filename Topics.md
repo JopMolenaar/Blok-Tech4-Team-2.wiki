@@ -39,3 +39,21 @@ Hierdoor begreep ik meer wat testen inhield en gaf mij een start om mocha te int
 --
 Passport is authentication middleware for Node. It offers more detailed support for authentication using a username and password but also external login methods like Facebook, Twitter.
 
+### Wat is passport.js?
+Passport.js is een tool voor Node.js-applicaties waarmee je gemakkelijk gebruikersauthenticatie kunt implementeren. Het neemt veel van de complexiteit weg die komt kijken bij het toevoegen van inloggen, registreren en sessiebeheer.
+
+Wat handig is aan Passport.js, is dat het je verschillende opties geeft voor authenticatie. Je kunt kiezen voor lokale authenticatie met gebruikersnamen en wachtwoorden, maar ook voor externe authenticatie via platforms zoals Google, Facebook of Twitter. Hierdoor kan je de strategie kiezen die het beste bij jouw applicatie past. Een ander voordeel is dat Passport.js gemakkelijk te integreren is. Het werkt goed samen met verschillende frameworks en tools die je mogelijk al gebruikt.
+
+Verder kun je met Passport.js ook plug-ins toevoegen om de authenticatie aan te passen aan jouw specifieke behoeften. Zo kun je bijvoorbeeld aangepaste authenticatielogica implementeren of integreren met andere externe services.
+
+Kortom, Passport.js maakt het toevoegen van gebruikersauthenticatie aan Node.js-applicaties een stuk eenvoudiger. Het biedt verschillende strategieën, is redelijk makkelijk te integreren en kan worden aangepast aan jouw persoonlijke voorkeuren. Met Passport.js kan je snel en efficiënt een betrouwbare en veilige gebruikersauthenticatie implementeren.
+
+### Hoe heb ik passport.js gebruikt?
+Binnen onze applicatie heb ik passport.js gebruikt om de gebruiker de mogelijkheid te geven om met google in te loggen. hierdoor kunnen zij de sign up stap overslaan en gelijk een account creëren doormiddel van het gebruikt van de account informatie van hun al bestaande google account. 
+
+Recources:
+- https://www.passportjs.org/
+- [Tutorial by Coding Shiksha](https://youtu.be/uA1VO_E8tXM)
+- [Google API](https://developers.google.com/identity/protocols/oauth2)
+- [ChatGPT](https://chat.openai.com/)
+
