@@ -51,7 +51,9 @@ Kortom, Passport.js maakt het toevoegen van gebruikersauthenticatie aan Node.js-
 ### Hoe heb ik passport.js gebruikt?
 Binnen onze applicatie heb ik passport.js gebruikt om de gebruiker de mogelijkheid te geven om met google in te loggen. hierdoor kunnen zij de sign up stap overslaan en gelijk een account creëren doormiddel van het gebruikt van de account informatie van hun al bestaande google account. 
 
-Recources:
+<img width="473" alt="image" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/44933a99-5dd3-4be8-9d7e-c13839dd0b19">
+
+### Recources:
 - https://www.passportjs.org/
 - [Tutorial by Coding Shiksha](https://youtu.be/uA1VO_E8tXM)
 - [Google API](https://developers.google.com/identity/protocols/oauth2)
