@@ -20,12 +20,26 @@ Door het comprimeren van afbeeldingen kan de de grootte van deze files significa
 
 Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
 
-## Uglify
+## How to Uglify
 
 <img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/cf8aca32-443a-4305-8aed-b3d5cac9df9b" width="100%">
 
 <br></br>
-Uglify werkt doormiddel van UglifyJS, dit is een veelgebruikte tool voor het minimaliseren van JavaScript-bestanden. Het doel van deze tool is om de omvang van JavaScript-bestanden te verkleinen door onnodige tekens, spaties en variabelen te verwijderen, evenals door variabelen van een andere naam te voorzien. Het resultaat is een gecomprimeerde versie van de code.
+Er zijn een aantal verschillende manieren om Uglifying toe te passen.
+- Minification: Minification houdt in dat onnodige tekens worden verwijderd uit de code, zoals spaties, regelovergangen en opmerkingen. Dit vermindert de bestandsgrootte en maakt de code moeilijker leesbaar. Er zijn verschillende minificatietools beschikbaar voor verschillende programmeertalen, zoals UglifyJS voor JavaScript en Terser voor JavaScript en TypeScript.
+
+- Variabelen hernoemen: Een veelgebruikte techniek is het hernoemen van variabelen, functies en klassen naar kortere en minder betekenisvolle namen. Dit maakt de code moeilijker te volgen en te begrijpen. Het is echter belangrijk om op te merken dat overdreven gebruik van deze techniek de code ononderhoudbaar kan maken.
+
+- Code obfuscation: Dit houdt in dat de code op een manier wordt getransformeerd die het moeilijk maakt om de logica ervan te begrijpen. Technieken zoals het vervangen van betekenisvolle namen door betekenisloze namen, het gebruik van gecodeerde of versleutelde strings en het toevoegen van overmatige controlestructuren kunnen de code moeilijker maken om te reverse-engineeren. Tools zoals Obfuscator voor JavaScript kunnen dit proces automatiseren.
+
+- Function-inlining: Functie-inlining houdt in dat functieaanroepen worden vervangen door de daadwerkelijke code van de functie. Deze techniek vermindert het aantal functieaanroepen en kan de code moeilijker leesbaar maken, vooral bij overmatig gebruik. Het kan echter een negatieve invloed hebben op de onderhoudbaarheid van de code en de bestandsgrootte vergroten.
+
+- Code opsplitsen in meerdere bestanden: Door de code op te splitsen in meerdere bestanden en technieken zoals het samenvoegen (concatenation) of bundelen (bundling) te gebruiken, kan het moeilijker worden om de logische stroom van het programma te begrijpen. Tools zoals webpack voor JavaScript kunnen hierbij helpen.
+
+Hoewel het Uglyfying van code voordelen heeft, er zijn ook nadelen aan verbonden. De code is moeilijker te debuggen, te onderhouden en te begrijpen, zowel voor mensen als voor tools.
+
+## Hoe heb ik Uglyfying toegepast?
+Voor ons project heb ik gebruik gemaakt van van UglifyJS, dit is een veelgebruikte tool voor het minimaliseren van JavaScript-bestanden. Het doel van deze tool is om de omvang van JavaScript-bestanden te verkleinen door onnodige tekens, spaties en variabelen te verwijderen, evenals door variabelen van een andere naam te voorzien. Het resultaat is een gecomprimeerde versie van de code.
 
 Het proces van UglifyJS kan worden onderverdeeld in verschillende stappen. Allereerst wordt de JavaScript-code geanalyseerd met behulp van een lexer, die de code opsplitst in afzonderlijke tokens, zoals sleutelwoorden, operators, variabelen en strings.
 
@@ -37,7 +51,19 @@ Expressies worden vereenvoudigd en geoptimaliseerd, bijvoorbeeld door het evalue
 
 Nadat deze transformaties zijn toegepast, genereert UglifyJS de geminificeerde JavaScript-code door de geoptimaliseerde AST te doorlopen en om te zetten naar een tekenreeksrepresentatie.
 
-Het gebruik van UglifyJS resulteert in kleinere JavaScript-bestanden, waardoor websites sneller kunnen worden gedownload en betere prestaties kunnen leveren. Het is echter van belang om voorzichtig te zijn bij het toepassen van agressieve optimalisaties, aangezien dit de functionaliteit van de resulterende code kan beïnvloeden. Het wordt aanbevolen om de geminificeerde code grondig te testen om te controleren of deze correct functioneert zoals verwacht.
+Het gebruik van UglifyJS resulteert in kleinere JavaScript-bestanden, waardoor websites sneller kunnen worden gedownload en betere prestaties kunnen leveren. Het is echter van belang om voorzichtig te zijn bij het toepassen van agressieve optimalisaties, aangezien dit de functionaliteit van de resulterende code kan beïnvloeden. Het is belangrijk om de geminificeerde code grondig te testen om te controleren of deze correct functioneert.
+
+## welke onderdelen uit UglifyJS heb ik gebruikt?
+Dit is een breakdown van de opties die ik heb gebruikt:
+
+- `-c` or `--compress`: Enables code compression.
+- `-m` or `--mangle`: Enables variable en function naam mangling.
+- `-o [output.js]` or `--output [output.js]`: Specificeert de output file naam.
+
+En dit heb ik vervolgens als het volgende command geschreven:
+```
+uglifyjs server.js -o server.min.js -c -m
+```
 
 ## Lazy loading?
 Lazy loading is een techniek die wordt gebruikt om het laden of initialiseren van een bron uit te stellen totdat deze daadwerkelijk nodig is. In plaats van alle bronnen direct te laden, wordt het laden ervan uitgesteld totdat de bron specifiek wordt opgevraagd.
