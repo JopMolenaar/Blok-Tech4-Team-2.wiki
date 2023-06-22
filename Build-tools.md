@@ -36,6 +36,7 @@ Kortom, ik heb Gulp gekozen vanwege de flexibiliteit en de mogelijkheid om mijn 
 
 **gulp-livereload:** Met behulp van de gulp-livereload-plug-in en de bijbehorende LiveReload-browserextensie kun je wijzigingen in je CSS-bestanden direct in de browser zien, zonder handmatig de pagina te vernieuwen. Zodra je wijzigingen opslaat, wordt automatisch de webpagina herladen, waardoor je onmiddellijk het resultaat kunt zien en je ontwikkelingsproces versnelt.
 
+
 ***
 
 ### Bronnen
