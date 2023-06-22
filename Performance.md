@@ -20,7 +20,9 @@ Door het comprimeren van afbeeldingen kan de de grootte van deze files significa
 
 Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
 
-## Uglify?
+## Uglify
+<img width="696" alt="image" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/cf8aca32-443a-4305-8aed-b3d5cac9df9b">
+
 Uglify werkt doormiddel van UglifyJS, dit is een veelgebruikte tool voor het minimaliseren van JavaScript-bestanden. Het doel van deze tool is om de omvang van JavaScript-bestanden te verkleinen door onnodige tekens, spaties en variabelen te verwijderen, evenals door variabelen van een andere naam te voorzien. Het resultaat is een gecomprimeerde versie van de code.
 
 Het proces van UglifyJS kan worden onderverdeeld in verschillende stappen. Allereerst wordt de JavaScript-code geanalyseerd met behulp van een lexer, die de code opsplitst in afzonderlijke tokens, zoals sleutelwoorden, operators, variabelen en strings.
