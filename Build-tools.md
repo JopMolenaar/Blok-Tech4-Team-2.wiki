@@ -58,15 +58,19 @@ Some key features of Rollup are:
 - Offers more elasticity.
 
 
-# Task runner (gulp, grunt of iets anders):
+# Task runner (gulp, grunt of iets anders) - Jop:
 ## Wat is een task runner? 
 Een task runner kan bepaalde taken zoals het brengen van scss naar css, het minifyen en het lelijk maken van files en nog meer, automatiseren. Er zijn een aantal verschillende taskrunners namelijk onderandere Gulp, Grunt, en Bower. Bower is handig voor het managen van de client-side libraries en Gulp en Grunt zijn vooral voor het automatiseren van de workflow. Gulp is wel sneller dan Grunt en ik ben al een keer in aanraking gekomen met Gulp op stage, hierdoor kies ik ervoor om Gulp in ons project te verwerken. 
 
 Dit is uiteindelijk gelukt na wat trial and error en het proberen te begrijpen. Ik begrijp het nu en het ziet er al iets overzichtelijker uit. Ik ben gestart met alleen het converten van scss naar css maar met gulp kan je nog veel meer automatiseren zoals minifyen en uglifyen van de css files, maar ook script files en nog meer. 
 
 ### Bronnen: 
-- https://stackoverflow.com/questions/34287542/what-are-the-differences-between-grunt-gulp-js-and-bower-why-when-to-use-the
-- https://cmatskas.com/setting-up-a-gulp-task-with-visual-studio-code/#:~:text=Open%20the%20Node.,This%20command%20installs%20Gulp%20globally.
-- https://www.keycdn.com/blog/gulp-vs-grunt#:~:text=Gulp%20vs%20Grunt%3A%20Speed&text=The%20reason%20for%20Gulp's%20current,one%20task%20at%20a%20time.
-- https://www.youtube.com/watch?v=LYbt50dhTko
-- https://gulpjs.com/
+Stack Overflow. (2016, January 2). What are the differences between Grunt, Gulp.js, and Bower? Why/when to use them? https://stackoverflow.com/questions/34287542/what-are-the-differences-between-grunt-gulp-js-and-bower-why-when-to-use-them
+
+Matskas, C. (2017, January 2). Setting up a Gulp task with Visual Studio Code. cmatskas. https://cmatskas.com/setting-up-a-gulp-task-with-visual-studio-code/#:~:text=Open%20the%20Node.,This%20command%20installs%20Gulp%20globally.
+
+KeyCDN. (2017, February 28). Gulp vs Grunt: What's the difference and which is better? https://www.keycdn.com/blog/gulp-vs-grunt#:~:text=Gulp%20vs%20Grunt%3A%20Speed&text=The%20reason%20for%20Gulp's%20current,one%20task%20at%20a%20time.
+
+DesignCourse. (2017, February 28). Gulp Tutorial. YouTube. https://www.youtube.com/watch?v=LYbt50dhTko
+
+Gulp.js. (n.d.). Gulp.js. https://gulpjs.com/
