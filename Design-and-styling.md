@@ -1,4 +1,7 @@
 ## Styleguide: Quinesha
+Voor het team project heb ik een styling guide gemaakt zodat de uiteindelijke website er meer als een geheel uit zou komen te zien. Hierdoor is het makkelijker voor teamleden om te achterhalen hoe iets eruit moet zin en waar zij zich grofweg aan moeten houden. Dit maakt samenwerken makkelijker en zorgt ervoor dat er minder vaak overlegd hoeft te worden over hoe onderdelen van de site eruit moet komen te zien.
+Ik heb gekozen voor een paars en groen thema met veel wit.  
+
 ![Web 1920 – 1](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/b249fa6c-e3e1-45fc-9c07-30547206276c)
 
 ## Images
