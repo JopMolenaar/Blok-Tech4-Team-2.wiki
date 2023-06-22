@@ -8,8 +8,11 @@
 # Hoe minimize je plaatjes/bestanden?
 Het minimizen van plaatjes en bestanden kan op verschillende manieren. Een aantal van deze manieren zijn als volgt: 
 
-## Image Compression
+## Image Compressio
 Door het comprimeren van afbeeldingen kan de de grootte van deze files significant verkleinen zonder de kwaliteit van de afbeeldingen te verlagen. Om dit te kunnen doen kan je gebruik maken van verschillende soorten tools of libraries zoals TinyPNG, TinyJPG, ImageOptim of Kraken.io. 
+![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/52b61dda-7cc8-4e70-b898-9eb8cdfda7aa)
+![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/59c2e0f4-b1ff-4b82-ad0e-d0484fc6a4b2)
+![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/86e9a92a-502d-4bcf-9570-a02e830461b0)
 
 ## Image formats
 Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
@@ -68,6 +71,14 @@ lazyImages.forEach(image => {
 })
 ```
 In deze code geef ik aan dat lazyImages alle images zijn met de class lazy-load. Dan vervolgens remove ik die class op het moment dat de image geobserveerd word door de IntersectionObserver. Waardoor de image geladen word waarna de observer stopt met het observeren.
+
+## Sources
+[TinyPNG](https://tinypng.com/)
+[TinyJPG](https://tinyjpg.com/)
+[imageoptim](https://imageoptim.com/howto.html)
+[mdn web docs Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
+[mdn web docs Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
+[ChatGPT](https://chat.openai.com/)
 
 ## Arron
 - Minify requests (img/css/js/html)
