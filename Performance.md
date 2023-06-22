@@ -13,7 +13,7 @@ Door het comprimeren van afbeeldingen kan de de grootte van deze files significa
 
 <img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/59c2e0f4-b1ff-4b82-ad0e-d0484fc6a4b2" width="20%">
 <img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/86e9a92a-502d-4bcf-9570-a02e830461b0">
-<img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/52b61dda-7cc8-4e70-b898-9eb8cdfda7aa">
+<img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/52b61dda-7cc8-4e70-b898-9eb8cdfda7aa"width="90%">
 
 ## Image formats
 Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
