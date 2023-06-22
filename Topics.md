@@ -28,8 +28,10 @@ de volgende foutafhandelingsmechanismen:
 As your application becomes 'larger' it's common to add an extra testing step. Basically unit testing is checking that a function by itself, separate from everything around, should do what it is intended to do. Mocha (a JavaScript test framework) can be a good starting point.
 
 Een aantal bronnen die ik heb bekeken zijn:
-- https://www.youtube.com/watch?v=MLTRHc5dk6s
-- https://www.youtube.com/watch?v=xDI2KK2gSgQ
+
+- Traversy Media. (2017, November 15). Intro To JavaScript Unit Testing With Mocha JS & ChaiVideo]. YouTube. https://www.youtube.com/watch?v=MLTRHc5dk6s
+
+- MammothInteractive. (2018, September 17).Simple Node.js Unit Testing with Mocha [Video]. YouTube. https://www.youtube.com/watch?v=xDI2KK2gSgQ
 
 Hierdoor begreep ik meer wat testen inhield en gaf mij een start om mocha te integreren in ons project. Het toevoegen van mocha heb ik gedaan door eerst een mapje met een punt aan te maken met daarin een test bestand, het leek mij niet dat dat in de repo zou moeten staan. In dat mapje ben ik gaan oefenen met mocha door een tutorial te volgen. Met mocha kan je functies testen, daarvoor moet je eerst assert requireen door: 
 ```js 
