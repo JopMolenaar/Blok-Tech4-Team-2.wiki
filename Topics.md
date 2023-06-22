@@ -53,7 +53,7 @@ Binnen onze applicatie heb ik passport.js gebruikt om de gebruiker de mogelijkhe
 
 <img width="473" alt="image" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/44933a99-5dd3-4be8-9d7e-c13839dd0b19">
 
-### Recources:
+### Quinesha's Recources:
 - https://www.passportjs.org/
 - [Tutorial by Coding Shiksha](https://youtu.be/uA1VO_E8tXM)
 - [Totorial by Web Dev Simplified](https://www.youtube.com/watch?v=-RCnNyD0L-s&t=599s)
