@@ -213,7 +213,11 @@ Om dit te gebruiken voeg de volgende code aan binnen een <link>
 >
 
 ```
-
+## sources
+- [WP-Rocket](https://wp-rocket.me/blog/guide-web-font-optimization/)
+- [Web-dev](https://web.dev/optimize-webfont-loading/)
+- [Dev](https://dev.to/danielbellmas/preload-fonts-2jh7)
+- [pagespeed](https://pagespeedchecklist.com/optimize-fonts)
 
 
 
