@@ -39,4 +39,4 @@ Must have
 - Bundler voor css - Mila
 - Bundler voor js - Thije
 - Taskrunner - Jop
-- Deel performance uitwerken () - Arron
+- Deel performance uitwerken (Minify requests, Remove "render-blocking" resources, Use cashing appropriately, Compress assets (gzip)) - Arron
