@@ -12,7 +12,7 @@ Het minimizen van plaatjes en bestanden kan op verschillende manieren. Een aanta
 Door het comprimeren van afbeeldingen kan de de grootte van deze files significant verkleinen zonder de kwaliteit van de afbeeldingen te verlagen. Om dit te kunnen doen kan je gebruik maken van verschillende soorten tools of libraries zoals TinyPNG, TinyJPG, ImageOptim of Kraken.io. 
 
 ![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/52b61dda-7cc8-4e70-b898-9eb8cdfda7aa)
-![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/59c2e0f4-b1ff-4b82-ad0e-d0484fc6a4b2)
+<img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/59c2e0f4-b1ff-4b82-ad0e-d0484fc6a4b2" width="20%">
 ![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/86e9a92a-502d-4bcf-9570-a02e830461b0)
 
 ## Image formats
