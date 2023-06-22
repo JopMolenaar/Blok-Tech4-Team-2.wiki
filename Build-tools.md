@@ -1,4 +1,4 @@
-# Bundle CSS: (POST/ RPE PROCESSOR)
+# Bundle CSS: (Mila)
 
 ### Parcel
 Met Parcel kun je verschillende CSS-bestanden importeren en ze bundelen tot één bestand dat efficiënt kan worden geladen door een webbrowser. Het biedt ook opties voor het optimaliseren van CSS-code, zoals het verwijderen van ongebruikte stijlen en het verkleinen van de bestandsgrootte.
