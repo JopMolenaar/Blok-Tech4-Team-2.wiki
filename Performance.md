@@ -16,6 +16,8 @@ Door het comprimeren van afbeeldingen kan de de grootte van deze files significa
 <img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/e3276803-351a-492a-bebb-3d5ee1e288eb">
 
 ## Image formats
+![image](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/1e545594-1b6e-434d-9296-63977467fcda)
+
 Door het kiezen van de juiste formats gebaseerd op content en requirements kan ook helpen met het verminderen van de grootte van je bestanden. Kies bijvoorbeeld voor JPEG bij het gebruik van foto's of complexe afbeeldingen, PNG voor afbeeldingen met transparante delen of infographics en SVG voor vector afbeeldingen.
 
 ## Uglify?
