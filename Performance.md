@@ -22,9 +22,9 @@ Door het kiezen van de juiste formats gebaseerd op content en requirements kan o
 
 ## Uglify
 
-<img width="100%" alt="image" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/cf8aca32-443a-4305-8aed-b3d5cac9df9b">
+<img src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/cf8aca32-443a-4305-8aed-b3d5cac9df9b" width="100%">
 
-<br>
+<br></br>
 Uglify werkt doormiddel van UglifyJS, dit is een veelgebruikte tool voor het minimaliseren van JavaScript-bestanden. Het doel van deze tool is om de omvang van JavaScript-bestanden te verkleinen door onnodige tekens, spaties en variabelen te verwijderen, evenals door variabelen van een andere naam te voorzien. Het resultaat is een gecomprimeerde versie van de code.
 
 Het proces van UglifyJS kan worden onderverdeeld in verschillende stappen. Allereerst wordt de JavaScript-code geanalyseerd met behulp van een lexer, die de code opsplitst in afzonderlijke tokens, zoals sleutelwoorden, operators, variabelen en strings.
