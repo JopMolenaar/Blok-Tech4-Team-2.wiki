@@ -35,11 +35,8 @@ Must have
 
 # Non code taakverdeling
 - Design uitwerken + Deel performance
- (- Minimize assets
-- Lazy loading
-- Uglify) - Quinesha
+(Minimize assets, Lazy loading, Uglify) - Quinesha
 - Bundler voor css - Mila
 - Bundler voor js - Thije
 - Taskrunner - Jop
-- Deel performance uitwerken ()
-- Arron
+- Deel performance uitwerken () - Arron
