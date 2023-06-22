@@ -24,8 +24,11 @@ Voor code splitting, lazy loading of hot module replacement, dan is webpack well
 
 ***
 ### Gekozen
+Ik heb Gulp gekozen omdat het flexibel is en kan worden aangepast aan mijn manier van werken. Met Gulp kan ik specifieke taken uitvoeren, zoals het omzetten van Sass naar CSS, het verkleinen van CSS-bestanden en het combineren van JavaScript-bestanden.
 
-Uiteidelijk heb ik ervoor gekozen om gulp te gebruiken, een van de andere teamleden was hier al mee begonnen ik heb ervoor gekozen om mijn deel hier aan toevoegen inplaats van verschillende bundlers. Er is ontzettend veel wat je met gulp kan gaan doen. Ik heb gekozen om 3 onderdelen te verwerken=
+Gulp heeft veel extra functies die beschikbaar zijn via plug-ins, en er is een actieve gemeenschap van ontwikkelaars die ondersteuning biedt en nuttige informatie deelt.
+
+Kortom, ik heb Gulp gekozen vanwege de flexibiliteit en de mogelijkheid om mijn ontwikkelingsproces aan te passen, met hulp van andere ontwikkelaars in de gemeenschap.Ook had een van de andere teamleden hiervoor gekozen daarom heb ik besloten om mijn deel hier aan toevoegen inplaats van verschillende bundlers. Ik heb gekozen om deze 3 onderdelen te verwerken=
 
 **gulp-autoprefixer:** Deze plug-in is essentieel om ervoor te zorgen dat je CSS-regels correct werken in verschillende webbrowsers. Met behulp van automatische vendor-prefixes worden specifieke CSS-eigenschappen toegevoegd aan je stijlen. Hierdoor worden compatibiliteitsproblemen tussen browsers voorkomen en krijg je een consistente weergave van je webpagina.
 
