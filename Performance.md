@@ -166,6 +166,7 @@ Het lettertype wordt onmiddellijk weergegeven als het beschikbaar is, anders wor
 
 Ik ga gebruik maken van het font-display: fallback
 
+```
 @font-face {
   font-family: "poppins-bold";
   src: url(../../fonts/Poppins-Bold.woff2);
@@ -173,11 +174,14 @@ Ik ga gebruik maken van het font-display: fallback
   font-display: fallback; /*aangeven wat de browser moet doen tijdens het laden*/
 }
 
+```
+
 ### Font-preload
 
 font-preload is een techniek om lettertypen vooraf te laden op een webpagina, voordat ze daadwerkelijk nodig zijn. Het wordt gebruikt om de laadtijd van lettertypen te optimaliseren en ervoor te zorgen dat de tekst op de pagina sneller wordt weergegeven.
 Om dit te gebruiken voeg de volgende code aan binnen een <link>
 
+```
 <link 
     rel="preload" 
     as="font" 
@@ -186,6 +190,7 @@ Om dit te gebruiken voeg de volgende code aan binnen een <link>
     crossorigin="anonymous"
 >
 
+```
 
 
 
