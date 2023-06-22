@@ -61,7 +61,7 @@ Deze test geeft dit in de terminal:
  
 <img width="439" alt="Screenshot 2023-06-22 at 21 40 46" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/112875494/33fcde55-937b-4fb4-a8b8-fe107131a940">
 
-Dit kan je ook doen met grotere functies. Het doel van het testen met mocha is...
+Dit kan je ook doen met grotere functies. Het doel van het testen met mocha is dat je uiteindelijk weet of je functie goed werkt of niet, als je functie niet goed werkt dan moet je of de test aanpassen of de functie. 
 
 
 
