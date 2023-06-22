@@ -32,6 +32,8 @@ Kortom, ik heb Gulp gekozen vanwege de flexibiliteit en de mogelijkheid om mijn 
 
 **gulp-autoprefixer:** Deze plug-in is essentieel om ervoor te zorgen dat je CSS-regels correct werken in verschillende webbrowsers. Met behulp van automatische vendor-prefixes worden specifieke CSS-eigenschappen toegevoegd aan je stijlen. Hierdoor worden compatibiliteitsproblemen tussen browsers voorkomen en krijg je een consistente weergave van je webpagina.
 
+<img width="343" alt="Schermafbeelding 2023-06-22 om 23 07 11" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/92277795/1f776858-d226-4067-954a-cdf45759ced1">
+
 **gulp-clean-css:** Deze plug-in biedt optimalisatie voor je CSS-bestanden door ze te minimaliseren en te comprimeren. Dit leidt tot een aanzienlijke verkleining van de bestandsgrootte, wat op zijn beurt de laadtijd van je webpagina verbetert. Door overbodige opmaak te verwijderen en de CSS-code te optimaliseren, wordt de efficiëntie van je website verhoogd.
 
 **gulp-livereload:** Met behulp van de gulp-livereload-plug-in en de bijbehorende LiveReload-browserextensie kun je wijzigingen in je CSS-bestanden direct in de browser zien, zonder handmatig de pagina te vernieuwen. Zodra je wijzigingen opslaat, wordt automatisch de webpagina herladen, waardoor je onmiddellijk het resultaat kunt zien en je ontwikkelingsproces versnelt.
