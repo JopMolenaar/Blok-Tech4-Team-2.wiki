@@ -1,6 +1,7 @@
 # Bundlers
 
-![webpack-rollup](/images/webpack-rollup.jpg)
+![webpack-rollup](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/90254525/5d6728ea-65b0-4a3b-9f12-a2d9c3ad0c91)
+
 
 ## What do bundlers do?
 
@@ -10,7 +11,8 @@
 
 The first thing a module bundler does is generate a relationship map of all the served files. This process is called **Dependency Resolution**. What this does is start at the entry file which should be your main file. It then takes a look at the file to understand it's dependencies. After that it bundles all the parts of code that are needed to work and builds an **Dependency Graph**. The Dependency Graph can then be packed or converted into a single file which the browser can read. 
 
-![webpack-how-it-works](/images/webpack-how-it-works.jpg)
+![webpack-how-it-works](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/90254525/0dcdc3ac-5646-462a-83b0-d06f98d83844)
+
 
 
 -----
@@ -18,7 +20,8 @@ The first thing a module bundler does is generate a relationship map of all the 
 
 There are a lot of module bundlers out there in the example below you can see the downloads of the 5 most popular ones.
 
-![which-bundler](/images/which-bundler.jpg)
+![which-bundler](https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/90254525/de08e67e-5d3d-46d8-ae8b-3750868e48ce)
+
 
 As you can see webpack is by far the most popular one but is it also the best one?
 
