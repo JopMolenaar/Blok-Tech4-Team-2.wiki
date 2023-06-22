@@ -64,6 +64,28 @@ En dit heb ik vervolgens als het volgende command geschreven:
 ```
 uglifyjs server.js -o server.min.js -c -m
 ```
+## Uglify met gulp
+Na nog wat extra onderzoek en uitleg over gulp van de mensen die dat als topic hadden bleek dat het handiger was om de server te uglifyen met gulp. Hierdoor blijft de uglified server (ugly.js) up to date zolang gulp deze watched. en hoeft deze niet meer handmatig ge-update te worden. Ik heb dit gedaan met behulp can de volgende gulp task:
+
+```
+const uglify = require("gulp-uglify")
+const rename = require("gulp-rename")
+const argv = require("yargs").argv
+
+gulp.task("server-uglify", function() {
+	const compress = argv.c || argv.compress
+	const mangle = argv.m || argv.mangle
+	const output = argv.o || argv.output || "ugly.js"
+  
+	return gulp
+		.src("server.js")
+		.pipe(uglify({ compress, mangle }))
+		.pipe(rename(output))
+		.pipe(gulp.dest("./"))
+		.pipe(livereload())
+})
+```
+Hiermee voer ik dezelfde opties uit als voorheen maar nu doet gulp dit automatisch zodra er iets word veranderd in de "server.js".
 
 ## Lazy loading?
 Lazy loading is een techniek die wordt gebruikt om het laden of initialiseren van een bron uit te stellen totdat deze daadwerkelijk nodig is. In plaats van alle bronnen direct te laden, wordt het laden ervan uitgesteld totdat de bron specifiek wordt opgevraagd.
@@ -105,7 +127,7 @@ lazyImages.forEach(image => {
 ```
 In deze code geef ik aan dat lazyImages alle images zijn met de class lazy-load. Dan vervolgens remove ik die class op het moment dat de image geobserveerd word door de IntersectionObserver. Waardoor de image geladen word waarna de observer stopt met het observeren.
 
-## Sources
+## Quinesha's sources
 - [TinyPNG](https://tinypng.com/)
 - [TinyJPG](https://tinyjpg.com/)
 - [imageoptim](https://imageoptim.com/howto.html)
