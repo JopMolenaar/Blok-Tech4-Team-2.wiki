@@ -106,13 +106,13 @@ lazyImages.forEach(image => {
 In deze code geef ik aan dat lazyImages alle images zijn met de class lazy-load. Dan vervolgens remove ik die class op het moment dat de image geobserveerd word door de IntersectionObserver. Waardoor de image geladen word waarna de observer stopt met het observeren.
 
 ## Sources
-[TinyPNG](https://tinypng.com/)
-[TinyJPG](https://tinyjpg.com/)
-[imageoptim](https://imageoptim.com/howto.html)
-[npm UglifyJS](https://www.npmjs.com/package/uglify-js)
-[mdn web docs Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
-[mdn web docs Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
-[ChatGPT](https://chat.openai.com/)
+- [TinyPNG](https://tinypng.com/)
+- [TinyJPG](https://tinyjpg.com/)
+- [imageoptim](https://imageoptim.com/howto.html)
+- [npm UglifyJS](https://www.npmjs.com/package/uglify-js)
+- [mdn web docs Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
+- [mdn web docs Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
+- [ChatGPT](https://chat.openai.com/)
 
 ## Arron
 - Minify requests (img/css/js/html)
