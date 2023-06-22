@@ -36,7 +36,34 @@ Hierdoor begreep ik meer wat testen inhield en gaf mij een start om mocha te int
 const assert = require("assert")
 
 ```
-te typen. Hiermee kan je de assert package gebruiken voor assertions (beweringen/verklaringen). 
+te typen. Hiermee kan je de assert package gebruiken voor assertions (beweringen/verklaringen). Daarna kan je functies testen op hun uitkomst doormiddel van ```describe``` , ```it``` en ```assert``` zoals dit: 
+```js
+
+describe("Test", () => {
+    describe("Multiply", () => {
+        it("should be 15 when 3 x 5", () => {
+            const result = 5 * 3
+            assert.equal(result, 15)
+        })
+    })
+
+    describe("Divide", () => {
+        it("should not be 3 when 15 : 5", () => {
+            const value = 3
+            const result = 15 / 5
+            assert.notEqual(result, value)
+        })
+    })
+})
+
+```
+Deze test geeft dit in de terminal:
+ 
+<img width="439" alt="Screenshot 2023-06-22 at 21 40 46" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/112875494/33fcde55-937b-4fb4-a8b8-fe107131a940">
+
+Dit kan je ook doen met grotere functies.
+
+
 
 ## Quinesha
 
