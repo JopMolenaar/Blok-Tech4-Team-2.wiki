@@ -27,9 +27,11 @@ Voor code splitting, lazy loading of hot module replacement, dan is webpack well
 
 Uiteidelijk heb ik ervoor gekozen om gulp te gebruiken, een van de andere teamleden was hier al mee begonnen ik heb ervoor gekozen om mijn deel hier aan toevoegen inplaats van verschillende bundlers. Er is ontzettend veel wat je met gulp kan gaan doen. Ik heb gekozen om 3 onderdelen te verwerken=
 
-1. gulp-autoprefixer: Deze plug-in voegt automatisch vendor-prefixes toe aan je CSS-regels om ervoor te zorgen dat ze correct werken in verschillende webbrowsers.
-2. gulp-clean-css: Deze plug-in minimaliseert en comprimeert je CSS-bestanden om de bestandsgrootte te verkleinen en de laadtijd van je webpagina te verbeteren.
-3. gulp-livereload: Deze plug-in maakt gebruik van de LiveReload-browserextensie om automatisch je webpagina te herladen wanneer er wijzigingen worden gedetecteerd in je CSS-bestanden.
+**gulp-autoprefixer:** Deze plug-in is essentieel om ervoor te zorgen dat je CSS-regels correct werken in verschillende webbrowsers. Met behulp van automatische vendor-prefixes worden specifieke CSS-eigenschappen toegevoegd aan je stijlen. Hierdoor worden compatibiliteitsproblemen tussen browsers voorkomen en krijg je een consistente weergave van je webpagina.
+
+**gulp-clean-css:** Deze plug-in biedt optimalisatie voor je CSS-bestanden door ze te minimaliseren en te comprimeren. Dit leidt tot een aanzienlijke verkleining van de bestandsgrootte, wat op zijn beurt de laadtijd van je webpagina verbetert. Door overbodige opmaak te verwijderen en de CSS-code te optimaliseren, wordt de efficiëntie van je website verhoogd.
+
+**gulp-livereload:** Met behulp van de gulp-livereload-plug-in en de bijbehorende LiveReload-browserextensie kun je wijzigingen in je CSS-bestanden direct in de browser zien, zonder handmatig de pagina te vernieuwen. Zodra je wijzigingen opslaat, wordt automatisch de webpagina herladen, waardoor je onmiddellijk het resultaat kunt zien en je ontwikkelingsproces versnelt.
 
 ***
 
