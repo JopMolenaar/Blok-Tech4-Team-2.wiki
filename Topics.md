@@ -31,7 +31,7 @@ Een aantal bronnen die ik heb bekeken zijn:
 - https://www.youtube.com/watch?v=MLTRHc5dk6s
 - https://www.youtube.com/watch?v=xDI2KK2gSgQ
 
-Hierdoor begreep ik meer wat testen inhield en gaf mij een start om mocha te integreren in ons project. 
+Hierdoor begreep ik meer wat testen inhield en gaf mij een start om mocha te integreren in ons project. Het toevoegen van mocha heb ik gedaan door eerst een mapje met een punt aan te maken met daarin een test bestand, het leek mij niet dat dat in de repo zou moeten staan. 
 
 ## Quinesha
 
