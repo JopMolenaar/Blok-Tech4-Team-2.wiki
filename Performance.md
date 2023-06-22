@@ -36,9 +36,38 @@ Lazy loading wordt vaak gebruikt om de laadtijd van webpagina's of -applicaties 
 
 Het basisidee achter lazy loading is om alleen de inhoud te laden die op dat moment zichtbaar is voor de gebruiker, meestal binnen het zichtbare venster, en het laden van de rest van de inhoud uit te stellen totdat de gebruiker scrolt. Deze aanpak helpt bandbreedte te besparen en versnelt het renderen van de pagina.
 
-Lazy loading kan op verschillende manieren worden geïmplementeerd, in HTML bijvoorbeeld kan op het "img" -element lazy loading worden toegepast via het "loading" attribuut, waarbij je "lazy" kunt specificeren om lazy loading-gedrag te gebruiken.
+Lazy loading kan op verschillende manieren worden geïmplementeerd, in HTML bijvoorbeeld kan op het "img" -element lazy loading worden toegepast via het "loading" attribuut, waarbij je "lazy" kunt specificeren om lazy loading-gedrag te gebruiken. Maar er kan bijvoorbeeld ook gebruik gemaakt worden van een IntersectionObserver die kijkt wat er op dit moment zichtbaar is in het scherm en dit laad zodra het zichtbaar is.
 
 Over het algemeen is lazy loading een optimalisatietechniek die helpt bij het verbeteren van de prestaties en gebruikerservaring van webpagina's of -applicaties door het laden van niet direct nodige bronnen uit te stellen totdat deze wel nodig zijn.
+
+## Hoe heb ik lazyloading geïmplementeerd?
+Voor onze applicatie heb ik elke <img> tag de volgende 2 onderdelen gegeven. Een loading, en een class:
+```
+<img src="images/favicon.ico" alt="" loading="lazy" class="lazy-load"/>
+```
+De loading zorgt ervoor dat de images pas geladen worden zodra de pagina geladen word. Maar de class zorgt ervoor dat de images pas geladen worden op het moment dat de IntersectionObserver deze in het scherm zit verschijnen. Dit was in ieder geval het doel. Maar omdat alle images worden geladen via dezelfde img tag lijkt het niet te werken. Desalniettemin wil ik wel graag de code laten zien die ik hiervoor heb gebruikt.
+
+```
+//lazy loading 
+const lazyImages = document.querySelectorAll(".lazy-load")
+
+const lazyLoad = (entries, observer) => {
+	entries.forEach(entry => {
+		if (entry.isIntersecting) {
+			const img = entry.target
+			img.src = img.dataset.src
+			img.classList.remove("lazy-load")
+			observer.unobserve(img)
+		}
+	})
+}
+
+const observer = new IntersectionObserver(lazyLoad)
+lazyImages.forEach(image => {
+	observer.observe(image)
+})
+```
+In deze code geef ik aan dat lazyImages alle images zijn met de class lazy-load. Dan vervolgens remove ik die class op het moment dat de image geobserveerd word door de IntersectionObserver. Waardoor de image geladen word waarna de observer stopt met het observeren.
 
 ## Arron
 - Minify requests (img/css/js/html)
