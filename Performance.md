@@ -115,10 +115,58 @@ In deze code geef ik aan dat lazyImages alle images zijn met de class lazy-load.
 - [ChatGPT](https://chat.openai.com/)
 
 ## Arron
-- Minify requests (img/css/js/html)
-- Remove "render-blocking" resources
-- Use cashing appropriately 
-- Compress assets (gzip)
+
+###Fonts optimization
+
+Bijna alle moderne websites maken gebruik van aangepaste webfonts. Dit zijn niet-standaard lettertypen die door de browser worden geladen wanneer de website wordt geopend.
+Webfonts bieden de mogelijkheid om een betere webervaring te creëren, maar kunnen ook problemen veroorzaken tijdens het laden van de pagina, zoals verborgen tekst, langzame laadtijden en tijdelijke bevriezing van de weergave.
+
+Aangepaste lettertypen hebben zowel voordelen als nadelen. Het kan de vormgeving van de pagina verbeteren, maar het kan ook daarbij ook problemen veroorzaken.
+
+Er zijn drie manieren om fonts in te laden:
+
+1. web safe fonts
+2. font-service
+3. @font-face
+
+###Web safe fonts
+Web safe fonts zijn lettertypen die op de meeste computers en besturingssystemen beschikbaar zijn zonder dat ze apart hoeven te worden gedownload. Ze worden "veilig" genoemd omdat ze er consistent uitzien op verschillende apparaten en browsers. 
+Voorbeelden van web safe fonts zijn Arial, Times New Roman en Verdana. Deze lettertypen worden vaak gebruikt op websites omdat ze betrouwbaar zijn en goed werken op verschillende computers en browsers. Ze helpen problemen met het laden van lettertypen te voorkomen en zorgen ervoor dat de tekst op een duidelijke en consistente manier wordt weergegeven.
+
+###Font-service
+Een font-service is een online dienst waarmee webdevelopers aangepaste lettertypen kunnen gebruiken die niet standaard beschikbaar zijn op de meeste computers. Je kunt bijvoorbeeld gebruik maken van Google-fonts door een code-snippet van een specifieke font te kopiëren en plaatsen in je eigen stukje code. 
+
+###@font-face
+@font-face is een CSS-regel waarmee je aangepaste lettertypen op je website kunt gebruiken. Met @font-face kun je niet-standaard lettertypen laden en gebruiken, zodat je meer creatieve vrijheid hebt bij het vormgeven van je website. De methode heeft een snelle laadtijd, maar het vergt wel meer werk dan de andere twee, omdat @font-face lokaal gehost wordt.
+
+###Optimalisatie technieken
+
+Er zijn een aantal manieren om de laadtijden van een fonts te optimaliseren.
+In dit project ga ik gebruik maken van twee manieren:
+
+- font-display
+- font-preload
+
+
+###Font-display
+
+font-display is een CSS-eigenschap waarmee je kunt bepalen hoe lettertypen op een webpagina worden weergegeven tijdens het laden. Het stelt je in staat om te kiezen tussen snelheid en zichtbaarheid van het lettertype.
+
+###font-display: auto: 
+De standaardwaarde. Het browsergedrag wordt gevolgd, waarbij het lettertype mogelijk tijdelijk onzichtbaar kan zijn tijdens het laden, maar het biedt een goede balans tussen laadsnelheid en visuele weergave.
+
+###font-display: swap: 
+Het browsergedrag wordt gevolgd, maar het lettertype wordt snel vervangen door een fallback-lettertype totdat het gewenste lettertype is geladen. Dit zorgt voor een snelle zichtbare tekst, maar de weergave kan tijdens het laden veranderen.
+
+###font-display: block: 
+Het lettertype wordt geblokkeerd totdat het volledig is geladen. Dit zorgt voor een consistente weergave, maar kan de laadtijd van de pagina vertragen.
+
+###font-display: fallback: 
+Het lettertype wordt onmiddellijk weergegeven als het beschikbaar is, anders wordt een fallback-lettertype gebruikt. Dit geeft de hoogste prioriteit aan de snelst mogelijke weergave van tekst, zelfs als dit betekent dat het gewenste lettertype niet wordt gebruikt.
+
+
+
+
 
 
 ## Tool om website performance te testen
