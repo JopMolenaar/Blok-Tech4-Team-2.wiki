@@ -164,6 +164,27 @@ Het lettertype wordt geblokkeerd totdat het volledig is geladen. Dit zorgt voor 
 ### font-display: fallback: 
 Het lettertype wordt onmiddellijk weergegeven als het beschikbaar is, anders wordt een fallback-lettertype gebruikt. Dit geeft de hoogste prioriteit aan de snelst mogelijke weergave van tekst, zelfs als dit betekent dat het gewenste lettertype niet wordt gebruikt.
 
+Ik ga gebruik maken van het font-display: fallback
+
+@font-face {
+  font-family: "poppins-bold";
+  src: url(../../fonts/Poppins-Bold.woff2);
+  font-weight: bolder;
+  font-display: fallback; /*aangeven wat de browser moet doen tijdens het laden*/
+}
+
+### Font-preload
+
+font-preload is een techniek om lettertypen vooraf te laden op een webpagina, voordat ze daadwerkelijk nodig zijn. Het wordt gebruikt om de laadtijd van lettertypen te optimaliseren en ervoor te zorgen dat de tekst op de pagina sneller wordt weergegeven.
+Om dit te gebruiken voeg de volgende code aan binnen een <link>
+
+<link 
+    rel="preload" 
+    as="font" 
+    href="/my-font.woff2" 
+    type="font/woff2" 
+    crossorigin="anonymous"
+>
 
 
 
