@@ -61,7 +61,7 @@ Deze test geeft dit in de terminal:
  
 <img width="439" alt="Screenshot 2023-06-22 at 21 40 46" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/112875494/33fcde55-937b-4fb4-a8b8-fe107131a940">
 
-Dit kan je ook doen met grotere functies.
+Dit kan je ook doen met grotere functies. Het doel van het testen met mocha is...
 
 
 
