@@ -123,6 +123,3 @@ In deze code geef ik aan dat lazyImages alle images zijn met de class lazy-load.
 
 ## Tool om website performance te testen
 PageSpeed Insights
-
-## Tool om images te comprimeren
-Tinyjpg
