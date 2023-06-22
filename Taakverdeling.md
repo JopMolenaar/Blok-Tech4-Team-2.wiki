@@ -9,12 +9,6 @@ must have
 should have
 - Voorkeuren aanpassen form (backend) - Quinesha
 
-Front-end
-- Design
-- Minimize assets
-- Lazy loading
-- Uglify
-
 ## Mila
 Must have
 - Voorkeuren aangeven form (frontend)
@@ -40,8 +34,12 @@ Must have
 - Admin overview producten pagina (frontend)
 
 # Non code taakverdeling
-- Design uitwerken - Quinesha
+- Design uitwerken + Deel performance
+ (- Minimize assets
+- Lazy loading
+- Uglify) - Quinesha
 - Bundler voor css - Mila
 - Bundler voor js - Thije
 - Taskrunner - Jop
-- Performance uitwerken - Arron
+- Deel performance uitwerken ()
+- Arron
