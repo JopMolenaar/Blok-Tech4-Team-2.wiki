@@ -43,7 +43,7 @@ Kortom, ik heb Gulp gekozen vanwege de flexibiliteit en de mogelijkheid om mijn 
 * CSS. (z.d.). https://parceljs.org/languages/css/#:~:text=Parcel%20includes%20equivalents%20of%20autoprefixer,not%20need%20PostCSS%20at%20all.
 * Kanevsky, A. (2016). Gulp: A Web Developer’s Secret Weapon for Maximizing Site Speed. Toptal Engineering Blog. https://www.toptal.com/javascript/optimize-js-and-css-with-gulp
 * Bundling CSS with webpack Loaders. (z.d.). https://www.learnhowtoprogram.com/intermediate-javascript/test-driven-development-and-environments-with-javascript/bundling-css-with-webpack-loaders#:~:text=The%20loaders%20will%20actually%20transform,so%20webpack%20can%20bundle%20it.
-
+* https://dev.to/t/gulp
 # Bundle JS:
 
 ### Rollup
