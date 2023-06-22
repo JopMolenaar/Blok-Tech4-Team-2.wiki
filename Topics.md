@@ -85,7 +85,7 @@ Binnen onze applicatie heb ik passport.js gebruikt om de gebruiker de mogelijkhe
 
 <img width="473" alt="image" src="https://github.com/JopMolenaar/Blok-Tech4-Team-2/assets/113134070/44933a99-5dd3-4be8-9d7e-c13839dd0b19">
 
-## Mijn Code
+## Mijn passport code
 ```
 const GoogleStrategy = require("passport-google-oauth20").Strategy
 
